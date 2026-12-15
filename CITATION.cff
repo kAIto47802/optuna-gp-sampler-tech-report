@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Please cite the technical report if you use this repository in your research.
+title: Optuna GPSampler Technical Report Experiment Code
+type: software
+authors:
+  - family-names: Baba
+    given-names: Kaito
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/kAIto47802/optuna-gp-sampler-tech-report
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization"
+  authors:
+    - family-names: Watanabe
+      given-names: Shuhei
+    - family-names: Baba
+      given-names: Kaito
+    - family-names: Sawada
+      given-names: Eri
+    - family-names: Wang
+      given-names: Yunzhuo
+    - family-names: Ozaki
+      given-names: Yoshihiko
+    - family-names: Shibata
+      given-names: Masashi
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.21793"
+  url: https://arxiv.org/abs/2612.21793
+  identifiers:
+    - type: other
+      value: arXiv:2612.21793

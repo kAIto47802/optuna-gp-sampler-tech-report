@@ -1,0 +1,13 @@
+results/
+figures/
+
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
